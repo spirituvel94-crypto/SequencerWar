@@ -1,7 +1,7 @@
 #include <juce_audio_utils/juce_audio_utils.h>
 #include <juce_dsp/juce_dsp.h>
 using namespace juce;
-
+#define Grid NoteGrid
 struct Def { const char* id; float lo, hi, def; const char* choices; };
 static const char* WAVES = "Sine,Triangle,Saw,Square";
 static const char* TARGETS = "Off,Cutoff,Pitch,FM,Volume";
